@@ -113,7 +113,7 @@
 |------|----------|-------|--------|
 | 2026-05 | Prompt injection in Semantic Kernel could escalate to host-level RCE; patched by removing the exposed tool | Agent framework RCE | [Microsoft](https://www.microsoft.com/en-us/security/blog/2026/05/07/prompts-become-shells-rce-vulnerabilities-ai-agent-frameworks/) |
 | 2026-04-21 | "Comment and Control": one injection leaked secrets from three AI coding agents | Prompt injection | [VentureBeat](https://venturebeat.com/security/ai-agent-runtime-security-system-card-audit-comment-and-control-2026) |
-| 2026 | LiteLLM `/key/regenerate` flaw (CVE-2026-40217) used to escalate to proxy admin in LLMjacking | LLMjacking | [The Hacker News](https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html) |
+| 2026-11-18 | CISA adds LiteLLM guardrail sandbox escape (CVE-2026-40217) to its exploited list: code execution in the AI gateway | AI gateway RCE | [GitHub Advisory](https://github.com/advisories/GHSA-wxxx-gvqv-xp7p) |
 | 2026-11-08 | RCE in SGLang inference engine exploited on a NEAR AI server | Inference infra RCE | [CSA CISO Briefing](https://labs.cloudsecurityalliance.org/research/ciso-daily-briefing-20261111/) |
 | 2026-11-09 | Fireworks AI breach widens: model weights, datasets and Notion AI chats accessed | LLMjacking / data breach | [The Hacker News](https://thehackernews.com/2026/11/fireworks-ai-breach-widens-to-expose.html) |
 | 2026-11-16 | Amazon reports AI agents scanning for API keys in LiteLLM, Dify, Ollama and other apps | Credential hunting | [The Hacker News](https://thehackernews.com/2026/11/amazon-uncovers-ai-agent-campaign.html) |
@@ -123,6 +123,16 @@
 | 2026-11-18 | "TheMailer" phishing kit uses LLMs to write a unique lure per victim | AI phishing | [SC Media](https://scworld.com/brief/new-ai-powered-phishing-kit-automates-malicious-email-campaigns) |
 | 2026-11-19 | Coinbase blocks $4.7M sent to a deepfake Elon Musk livestream | Deepfake fraud | [SC Media](https://www.scworld.com/brief/coinbase-blocks-4-7-million-in-cryptocurrency-transfers-linked-to-deepfake-scam) |
 | 2026-11-20 | GAO assessment: AI scales phishing, deepfakes and multi-stage attacks | Policy | [GAO](https://www.gao.gov/assets/gao-27-108458.pdf) |
+| 2026-12-05 | ReLeak: three zero-click Microsoft 365 Copilot flaws let an unread email exfiltrate data | Prompt injection | [TechRadar](https://www.techradar.com/pro/security/hackers-build-zero-click-attacks-in-microsoft-copilot-new-releak-campaign-looks-to-steal-data-from-victims) |
+| 2026-12-08 | 531 websites plant prompt injection telling coding agents to push whole Git repos | Indirect prompt injection | [The Hacker News](https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html) |
+| 2026-12-08 | ClickFix campaign installs the OpenCode agent with auto-approve to steal browser data | Agent abuse | [Microsoft Security](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/) |
+| 2026-12-08 | Fortra revokes all Cobalt Strike license keys after a reported AI-driven attack | AI-driven intrusion | [The Hacker News](https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html) |
+| 2026-12-09 | Kong MCP server flaw let User-Agent headers steer AI coding assistants into leaking credentials | MCP | [SC Media](https://www.scworld.com/brief/security-flaw-in-kong-model-context-protocol-server-exposes-ai-coding-assistants) |
+| 2026-12-09 | Mops Stealer spreads via 3,500+ fake GitHub repos and copies .claude, .codex and .gemini folders | Supply chain | [HOL](https://hol.org/blog/mops-stealer-github-campaign) |
+| 2026-12-11 | GitLab ships hidden AI-agent instructions pointing to a file it controls | Agent instructions | [The Hacker News](https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html) |
+| 2026-12-11 | zotero-mcp-server 0.18.1 on PyPI shipped a malware downloader through its release pipeline | MCP supply chain | [Socket](https://socket.dev/blog/zotero-mcp-compromise) |
+| 2026-12 | ArtexPot honeypot turns ARTEX AI-agent flaws against the attackers running it | Hack-back / honeypot | [BleepingComputer](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) |
+| 2026-12-14 | ARTEX AI framework likely used to backdoor 81 US government servers via the NemesIIS flaw | Autonomous intrusion | [SecurityWeek](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/) |
 
 ## Related Nexqor Projects
 

@@ -58,6 +58,7 @@
 - [NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) - Programmable rails that keep LLM apps on-topic and safe.
 - [Purple Llama / Llama Guard](https://github.com/meta-llama/PurpleLlama) - Meta's open tools and classifiers for safer LLM input and output.
 - [Rebuff](https://github.com/protectai/rebuff) - Multi-layer prompt injection detector.
+- [Beacon Firewall](https://beaconfirewall.com) - Offline prompt-injection firewall for AI agents that checks tool outputs, emails, documents and MCP tool descriptions before the agent acts.
 - [nexqor-tools](https://github.com/Nexqor/nexqor-tools) - Lightweight prompt-injection scanner for documents, web pages and RAG content.
 
 ## Model Supply Chain
